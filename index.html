@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0c14">
+  <meta name="description" content="KRON. Веб-дизайн, чат-боты, автоматизация и внедрение ИИ в бизнес.">
+  <title>KRON</title>
+  <link rel="preload" href="prata-regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="motion.js" defer></script>
+</head>
+<body>
+  <section class="intro" id="intro" aria-label="Вступление KRON">
+    <div class="intro-stage">
+      <div class="intro-zoom" aria-hidden="true">
+        <div class="intro-eye">
+          <img class="eye-open" src="kron-eye-open.webp" width="1536" height="1024" alt="" fetchpriority="high">
+          <span class="eye-pupil"></span>
+          <span class="intro-wordmark">KRON</span>
+          <img class="eye-closed" src="kron-eye-closed.webp" width="1536" height="1024" alt="">
+        </div>
+      </div>
+      <div class="intro-blackout" aria-hidden="true"></div>
+      <div class="intro-controls wrap">
+        <p class="intro-hint">Прокрути вниз</p>
+        <a class="intro-skip" href="#top">Перейти к сайту</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="site" id="top" tabindex="-1">
+    <header class="top wrap">
+      <a class="brand" href="#intro" aria-label="KRON, к вступлению">KRON</a>
+    </header>
+
+    <main>
+      <section class="profile wrap" aria-labelledby="profile-title">
+        <div class="profile-copy">
+          <h1 id="profile-title">KRON</h1>
+          <p>Веб-дизайн, чат-боты и ИИ для бизнеса.</p>
+          <nav class="profile-nav" id="sections" aria-label="Разделы сайта" tabindex="-1">
+            <a href="#about">Обо мне</a>
+            <a href="#design">Сайты</a>
+            <a href="#bots">Чат-боты</a>
+            <a href="#automation">Автоматизация</a>
+            <a href="#ai">Внедрение ИИ</a>
+            <a href="#achievements">Достижения</a>
+          </nav>
+        </div>
+        <div class="brain-viewport" aria-hidden="true">
+          <video class="brain-video" src="kron-brain-wine.mp4" poster="kron-brain-poster.webp" autoplay muted loop playsinline></video>
+        </div>
+      </section>
+
+      <section class="detail-page" id="about" aria-labelledby="about-title" tabindex="-1">
+        <div class="detail-layout about-layout wrap">
+          <div class="about-text">
+            <h2 id="about-title">Обо мне</h2>
+            <div class="detail-copy">
+              <p>Занимаюсь веб-дизайном, разработкой чат-ботов и автоматизацией. Мне интересно, как ИИ помогает справляться с задачами, которые повторяются каждый день.</p>
+              <a href="#sections">К разделам</a>
+            </div>
+          </div>
+          <figure class="about-portrait">
+            <img src="kron-portrait.webp" width="900" height="1124" alt="Иллюстрированный портрет KRON в капюшоне" loading="lazy">
+          </figure>
+        </div>
+      </section>
+      <section class="detail-page" id="design" aria-labelledby="design-title" tabindex="-1">
+        <div class="detail-layout wrap">
+          <h2 id="design-title">Сайты</h2>
+          <div class="detail-copy">
+            <p>Проектирую лендинги и сайты, где посетитель быстро понимает, что вы предлагаете и как с вами связаться.</p>
+            <a href="#sections">К разделам</a>
+          </div>
+        </div>
+      </section>
+      <section class="detail-page" id="bots" aria-labelledby="bots-title" tabindex="-1">
+        <div class="detail-layout wrap">
+          <h2 id="bots-title">Чат-боты</h2>
+          <div class="detail-copy">
+            <p>Собираю ботов для записи клиентов, приёма заявок и ответов на частые вопросы.</p>
+            <a href="#sections">К разделам</a>
+          </div>
+        </div>
+      </section>
+      <section class="detail-page" id="automation" aria-labelledby="automation-title" tabindex="-1">
+        <div class="detail-layout wrap">
+          <h2 id="automation-title">Автоматизация</h2>
+          <div class="detail-copy">
+            <p>Связываю сервисы. Например, заявка с сайта сразу попадает в CRM, а команда получает уведомление.</p>
+            <a href="#sections">К разделам</a>
+          </div>
+        </div>
+      </section>
+      <section class="detail-page" id="ai" aria-labelledby="ai-title" tabindex="-1">
+        <div class="detail-layout wrap">
+          <h2 id="ai-title">Внедрение ИИ</h2>
+          <div class="detail-copy">
+            <p>Настраиваю помощников, которые ищут ответы в базе знаний и готовят черновики для команды.</p>
+            <a href="#sections">К разделам</a>
+          </div>
+        </div>
+      </section>
+      <section class="detail-page" id="achievements" aria-labelledby="achievements-title" tabindex="-1">
+        <div class="detail-layout achievements-layout wrap">
+          <h2 id="achievements-title">Достижения</h2>
+          <div class="achievement-list">
+            <article class="achievement-card achievement-card--static">
+              <h3>Сертификат Hugging Face</h3>
+              <p>Hugging Face Agents Course</p>
+            </article>
+            <article class="achievement-card achievement-card--static">
+              <h3>Награда Google Skills</h3>
+              <p>Introduction to Generative AI</p>
+            </article>
+          </div>
+          <div class="detail-copy"><a href="#sections">К разделам</a></div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
