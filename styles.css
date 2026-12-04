@@ -304,4 +304,3 @@ img { display: block; max-width: 100%; }
   .intro-eye { transition: none; }
 }
 
-.certificate-redaction { margin: 0; padding: .5rem; background: var(--mist); color: var(--background); text-align: center; font-size: .875rem; }
